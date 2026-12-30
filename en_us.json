@@ -1,0 +1,13 @@
+{
+  "item.cs2awp.awp": "AWP",
+  "item.cs2awp.awp_ammo": ".338 Lapua Magnum Round",
+  "key.cs2awp.reload": "Reload AWP",
+  "key.categories.cs2awp": "CS2 AWP",
+  "tooltip.cs2awp.awp.ammo": "Magazine: %1$s/%2$s",
+  "tooltip.cs2awp.awp.reloading": "Reloading",
+  "tooltip.cs2awp.awp.controls": "LMB fire, RMB scope, R reload",
+  "hud.cs2awp.reloading": "RELOADING",
+  "death.attack.awp": "%1$s was sniped",
+  "death.attack.awp.player": "%1$s was sniped by %2$s",
+  "death.attack.awp.item": "%1$s was sniped by %2$s using %3$s"
+}

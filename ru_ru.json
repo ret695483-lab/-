@@ -1,0 +1,13 @@
+{
+  "item.cs2awp.awp": "AWP",
+  "item.cs2awp.awp_ammo": "Патрон .338 Lapua Magnum",
+  "key.cs2awp.reload": "Перезарядка AWP",
+  "key.categories.cs2awp": "CS2 AWP",
+  "tooltip.cs2awp.awp.ammo": "Магазин: %1$s/%2$s",
+  "tooltip.cs2awp.awp.reloading": "Перезарядка",
+  "tooltip.cs2awp.awp.controls": "ЛКМ — выстрел, ПКМ — прицел, R — перезарядка",
+  "hud.cs2awp.reloading": "ПЕРЕЗАРЯДКА",
+  "death.attack.awp": "%1$s убит снайпером",
+  "death.attack.awp.player": "%1$s убит снайпером %2$s",
+  "death.attack.awp.item": "%1$s убит снайпером %2$s с помощью %3$s"
+}
